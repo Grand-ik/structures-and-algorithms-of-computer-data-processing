@@ -1,0 +1,14 @@
+[project]
+name = "structures-and-algorithms-of-computer-data-processing"
+version = "0.1.0"
+authors = [{name = "Nikita Gribanov", email = "theonlylimitisimagination@gmail.com"}]
+description = "Lab #22 of structures and algorithms of computer data processing"
+readme = "README.md"
+requires-python = ">=3.14,<=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mypy>=2.4.1",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "ruff>=0.17.6",
+]
