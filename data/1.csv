@@ -1,0 +1,16 @@
+coin_id,symbol,name,market_cap_rank
+1,BTC,Bitcoin,1
+2,ETH,Ethereum,2
+3,SOL,Solana,3
+4,BNB,BNB,4
+5,XRP,XRP,5
+6,ADA,Cardano,6
+7,DOGE,Dogecoin,7
+8,AVAX,Avalanche,8
+9,LINK,Chainlink,9
+10,TRX,TRON,10
+11,TON,Toncoin,11
+12,SUI,Sui,12
+13,XLM,Stellar,13
+14,DOT,Polkadot,14
+15,LTC,Litecoin,15
