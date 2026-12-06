@@ -18,3 +18,6 @@ dev = [
     "pydantic-settings>=2.16.4",
     "ruff>=0.17.6",
 ]
+
+[tool.ruff]
+line-length = 80
