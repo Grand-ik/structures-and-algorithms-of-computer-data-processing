@@ -15,5 +15,6 @@ dependencies = [
 dev = [
     "jupyterlab>=4.6.7",
     "mypy>=2.4.1",
+    "pydantic-settings>=2.16.4",
     "ruff>=0.17.6",
 ]
